@@ -14,6 +14,12 @@ Servidor [MCP](https://modelcontextprotocol.io) para o Claude (ou qualquer clien
 
 > **Atenção:** este servidor pode parar, reiniciar e **apagar** recursos do seu Coolify. Leia o [SECURITY.md](SECURITY.md), principalmente a seção sobre a confirmação ser uma convenção, e use um token com o menor poder que resolva o seu caso.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Os sites dos meus clientes ficam num servidor separado. Conferir se estavam no ar, ler logs ou voltar uma versão era manual, e um erro derruba o site de um cliente que paga. | Visão geral com checagem de HTTP e SSL, logs e rollback pela conversa. Toda mudança tem prévia dizendo qual site será afetado. |
+
 ## Ferramentas
 
 Leitura (sem confirmação):
